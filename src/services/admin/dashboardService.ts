@@ -11,11 +11,12 @@ import type {
 
 const menuItemsMock: MenuItem[] = [
   { id: 'menu-dashboard', nome: 'Dashboard', icone: 'settings', rota: '/admin/dashboard', ordem: 1, permissao: 'admin.view', ativo: true },
-  { id: 'menu-efetivo', nome: 'Efetivo', icone: 'user', rota: '/admin/efetivo', ordem: 2, permissao: 'staff.view', ativo: true },
-  { id: 'menu-investigacao', nome: 'Investigacao', icone: 'investigation', rota: '/admin/investigacao', ordem: 3, permissao: 'investigation.view', ativo: true },
-  { id: 'menu-academia', nome: 'Academia', icone: 'course', rota: '/admin/academia', ordem: 4, permissao: 'academy.view', ativo: true },
-  { id: 'menu-documentos', nome: 'Documentos', icone: 'document', rota: '/admin/documentos', ordem: 5, permissao: 'documents.view', ativo: true },
-  { id: 'menu-configuracoes', nome: 'Configuracoes', icone: 'settings', rota: '/admin/configuracoes', ordem: 6, permissao: 'settings.view', ativo: true },
+  { id: 'menu-efetivo', nome: 'Efetivo', icone: 'user', rota: '/admin/efetivo', ordem: 2, permissao: 'efetivo.visualizar', ativo: true },
+  { id: 'menu-estrutura', nome: 'Estrutura', icone: 'settings', rota: '/admin/estrutura', ordem: 3, permissao: 'efetivo.visualizar', ativo: true },
+  { id: 'menu-investigacao', nome: 'Investigacao', icone: 'investigation', rota: '/admin/investigacao', ordem: 4, permissao: 'investigation.view', ativo: true },
+  { id: 'menu-academia', nome: 'Academia', icone: 'course', rota: '/admin/academia', ordem: 5, permissao: 'academy.view', ativo: true },
+  { id: 'menu-documentos', nome: 'Documentos', icone: 'document', rota: '/admin/documentos', ordem: 6, permissao: 'documents.view', ativo: true },
+  { id: 'menu-configuracoes', nome: 'Configuracoes', icone: 'settings', rota: '/admin/configuracoes', ordem: 7, permissao: 'settings.view', ativo: true },
 ]
 
 const statisticsMock: Statistic[] = [

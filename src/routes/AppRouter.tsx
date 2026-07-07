@@ -6,6 +6,12 @@ import { ForgotPasswordPage, LoginPage, ResetPasswordPage } from '@/pages/Auth'
 import { AdminDashboardPage, AdminProfilePage, AdminSettingsPage } from '@/pages/Admin'
 import { DepartmentDetailsPage, DepartmentsPage } from '@/pages/Departments'
 import { AlbumDetailsPage, GalleryPage } from '@/pages/Gallery'
+import {
+  EffectiveCreatePage,
+  EffectiveListPage,
+  EffectiveMemberDetailsPage,
+  StructureManagementPage,
+} from '@/modules/effective/pages'
 import { PublicLayout } from '@/layouts/PublicLayout'
 import { InstitutionalPage } from '@/pages/Institutional'
 import { NewsDetailsPage, NewsPage } from '@/pages/News'
@@ -58,6 +64,10 @@ export const appRouter = createBrowserRouter([
         children: [
           { path: FUTURE_ROUTES.admin, element: <AdminDashboardPage /> },
           { path: FUTURE_ROUTES.adminDashboard, element: <AdminDashboardPage /> },
+          { path: FUTURE_ROUTES.adminEffective, element: <EffectiveListPage /> },
+          { path: FUTURE_ROUTES.adminEffectiveCreate, element: <EffectiveCreatePage /> },
+          { path: FUTURE_ROUTES.adminEffectiveDetails, element: <EffectiveMemberDetailsPage /> },
+          { path: FUTURE_ROUTES.adminStructure, element: <StructureManagementPage /> },
           { path: FUTURE_ROUTES.adminProfile, element: <AdminProfilePage /> },
           { path: FUTURE_ROUTES.adminSettings, element: <AdminSettingsPage /> },
         ],

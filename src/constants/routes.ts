@@ -19,6 +19,10 @@ export const FUTURE_ROUTES = {
   novaSenha: '/nova-senha',
   admin: '/admin',
   adminDashboard: '/admin/dashboard',
+  adminEffective: '/admin/efetivo',
+  adminEffectiveCreate: '/admin/efetivo/cadastrar',
+  adminEffectiveDetails: '/admin/efetivo/:id',
+  adminStructure: '/admin/estrutura',
   adminProfile: '/admin/perfil',
   adminSettings: '/admin/configuracoes',
 } as const
