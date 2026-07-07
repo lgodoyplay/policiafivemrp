@@ -1,0 +1,11 @@
+:root {
+  --font-primary: 'Inter', sans-serif;
+  --font-secondary: 'Roboto', sans-serif;
+
+  --text-hero: clamp(2rem, 3.7vw, 3.4rem);
+  --text-heading: clamp(1.45rem, 2.2vw, 2.2rem);
+  --text-subheading: clamp(1.125rem, 1.7vw, 1.45rem);
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+  --text-caption: 0.75rem;
+}

@@ -1,0 +1,6 @@
+export { departmentService } from '@/services/cms/departmentService'
+export { galleryService } from '@/services/cms/galleryService'
+export { homeService } from '@/services/cms/homeService'
+export { institutionService } from '@/services/cms/institutionService'
+export { newsService } from '@/services/cms/newsService'
+export { recruitmentService } from '@/services/cms/recruitmentService'
