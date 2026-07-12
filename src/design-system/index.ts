@@ -1,5 +1,0 @@
-export { Brand } from '@/design-system/components/Brand'
-export { Logo } from '@/design-system/components/Logo'
-export { LogoCompact } from '@/design-system/components/LogoCompact'
-export { AppIcon } from '@/design-system/icons/AppIcon'
-export { fadeIn, hoverLift, scaleIn, slideUp } from '@/design-system/animations/motion'
